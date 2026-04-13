@@ -1,0 +1,8 @@
+repos:
+-   repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0  # Versión de los hooks
+    hooks:
+    -   id: trailing-whitespace      # Elimina espacios en blanco al final de las líneas
+    -   id: end-of-file-fixer        # Asegura que todos los archivos terminen con una línea vacía
+    -   id: check-added-large-files  # Evita que subas archivos gigantes
+    -   id: mixed-line-ending        # Estandariza los saltos de línea
